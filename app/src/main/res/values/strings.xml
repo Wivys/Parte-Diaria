@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">Boletim de Campo</string>
+
+    <!-- Navegacao -->
+    <string name="nav_sheet">Folha</string>
+    <string name="nav_frontal">Frontal</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_codes">Códigos</string>
+    <string name="cd_toggle_theme">Alternar tema claro e escuro</string>
+    <string name="theme_mode_light">Claro</string>
+    <string name="theme_mode_dark">Escuro</string>
+    <string name="cd_share_production">Copiar informações da produção</string>
+    <string name="snackbar_production_copied">Informações da produção copiadas!</string>
+
+    <!-- Folha do Dia -->
+    <string name="sheet_title">Folha do Dia</string>
+    <string name="sheet_header_banner">INFORMAÇÕES REFERENTES A PRODUÇÃO DIA %1$s</string>
+    <string name="col_cod">COD.</string>
+    <string name="col_cod_short">COD</string>
+    <string name="col_descricao">DESCRIÇÃO</string>
+    <string name="col_horario">HORÁRIO</string>
+    <string name="col_hora_inicio">INÍCIO</string>
+    <string name="col_hora_final">FINAL</string>
+    <string name="col_total">TOTAL</string>
+    <string name="hint_description_short">Atividade</string>
+    <string name="hint_time_start">Início</string>
+    <string name="hint_time_end">Final</string>
+    <string name="col_sb">SB</string>
+    <string name="col_km_inicial">KM INICIAL</string>
+    <string name="col_km_final">KM FINAL</string>
+    <string name="summary_table_header">RESUMO DOS TEMPOS</string>
+    <string name="summary_km_header">RESUMO DA PRODUÇÃO (KM)</string>
+    <string name="summary_no_km">Adicione trechos de SB/KM acima para somar a produção.</string>
+    <string name="table_km_subtotal_label">SOMATÓRIA DOS TOTAIS (KM)</string>
+    <string name="production_total_table_label">PRODUÇÃO TOTAL (KM)</string>
+    <string name="action_add_row">Adicionar</string>
+    <string name="action_add_uppercase">ADICIONAR</string>
+    <string name="action_save_uppercase">SALVAR</string>
+    <string name="action_cancel_uppercase">CANCELAR</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_back_to_today">Voltar para hoje</string>
+    <string name="action_new_entry">Novo apontamento</string>
+    <string name="action_today">Hoje</string>
+    <string name="cd_previous_day">Dia anterior</string>
+    <string name="cd_next_day">Próximo dia</string>
+    <string name="cd_pick_date">Selecionar data</string>
+    <string name="empty_sheet_title">Nenhum apontamento hoje</string>
+    <string name="empty_sheet_subtitle">Toque em “Novo apontamento” para registrar códigos, horários e produção em KM.</string>
+    <string name="entries_section_title">Registros do turno</string>
+    <string name="entries_count_label">%1$d registros</string>
+    <string name="entry_count_single">1 registro</string>
+    <string name="cd_delete_entry">Excluir apontamento</string>
+    <string name="cd_edit_entry">Editar apontamento</string>
+    <string name="snackbar_entry_deleted">Registro %1$s removido</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="next_day_badge">+1 dia</string>
+
+    <!-- Resumo Final -->
+    <string name="summary_section_title">Resumo dos tempos por código</string>
+    <string name="summary_total_time_label">Tempo total apontado</string>
+    <string name="summary_no_times">Adicione lançamentos para calcular o resumo automaticamente.</string>
+    <string name="production_total_title">Produção total</string>
+    <string name="production_total_subtitle">Soma de todos os totais de KM/SB do dia</string>
+    <string name="production_segments_count">%1$d trechos com KM</string>
+    <string name="production_segments_single">1 trecho com KM</string>
+    <string name="production_segments_none">Nenhum trecho de KM lançado</string>
+
+    <!-- Formulario de Apontamento -->
+    <string name="form_new_title">Novo apontamento</string>
+    <string name="form_edit_title">Editar apontamento</string>
+    <string name="field_code_label">Código *</string>
+    <string name="field_code_placeholder">Toque para escolher o código</string>
+    <string name="picker_code_title">Selecionar código</string>
+    <string name="picker_code_search">Buscar sigla ou significado…</string>
+    <string name="picker_code_manage_link">Gerenciar lista de códigos</string>
+    <string name="field_description_label">Descrição (atividade realizada)</string>
+    <string name="field_description_placeholder">Atividade realizada (opcional)</string>
+    <string name="section_time_title">Horários e duração</string>
+    <string name="field_start_time">Horário início *</string>
+    <string name="field_end_time">Horário final *</string>
+    <string name="field_time_placeholder">--:--</string>
+    <string name="action_use_last_end">Continuar de %1$s</string>
+    <string name="action_now">Agora</string>
+    <string name="label_time_total">Total (Tempo)</string>
+    <string name="section_km_title">Produção / Trecho (SB e KM)</string>
+    <string name="field_sb_label">SB</string>
+    <string name="field_sb_placeholder">Ex: SB-04</string>
+    <string name="field_km_initial">KM inicial</string>
+    <string name="field_km_final">KM final</string>
+    <string name="label_km_total">Total KM</string>
+    <string name="action_save_entry">Salvar lançamento</string>
+    <string name="action_update_entry">Atualizar lançamento</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="time_picker_start_title">Escolher horário início</string>
+    <string name="time_picker_end_title">Escolher horário final</string>
+    <string name="hint_time_format">HH:mm</string>
+    <string name="cd_pick_time">Abrir seletor de relógio</string>
+    <string name="error_time_format">Use o formato HH:mm (ex: 08:15).</string>
+    <string name="form_editing_banner">Editando registro %1$s</string>
+    <string name="action_clear_form">Limpar</string>
+
+    <!-- Erros de Validacao -->
+    <string name="error_code_required">Selecione um código antes de salvar.</string>
+    <string name="error_start_required">Informe o horário início.</string>
+    <string name="error_end_required">Horário final obrigatório para o cálculo.</string>
+    <string name="error_same_time">Horário final não pode ser igual ao inicial.</string>
+    <string name="error_km_pair_required">Preencha KM inicial e KM final para calcular o total.</string>
+    <string name="error_km_invalid_number">Digite um valor numérico válido para KM.</string>
+    <string name="error_km_final_less">KM final deve ser maior ou igual ao KM inicial.</string>
+
+    <!-- Historico -->
+    <string name="history_title">Histórico Diário</string>
+    <string name="history_subtitle">Toque em uma data para abrir e editar a folha</string>
+    <string name="empty_history_title">Nenhuma folha salva ainda</string>
+    <string name="empty_history_subtitle">Assim que você registrar apontamentos na Folha do Dia, o histórico diário aparecerá aqui.</string>
+    <string name="history_production_label">Produção</string>
+    <string name="history_time_label">Tempo</string>
+
+    <!-- Codigos -->
+    <string name="codes_title">Códigos da Folha</string>
+    <string name="codes_subtitle">Personalize as siglas exibidas no seletor de apontamento</string>
+    <string name="action_new_code">Novo código</string>
+    <string name="dialog_new_code_title">Adicionar código</string>
+    <string name="dialog_edit_code_title">Editar código</string>
+    <string name="field_code_sigla">Sigla (ex: FF, PR)</string>
+    <string name="field_code_meaning">Significado / Nome</string>
+    <string name="field_code_category">Categoria visual</string>
+    <string name="category_production">Produção</string>
+    <string name="category_stop">Parada</string>
+    <string name="category_support">Apoio</string>
+    <string name="error_sigla_empty">Informe uma sigla (1 a 6 caracteres).</string>
+    <string name="error_meaning_empty">Informe o nome do código.</string>
+    <string name="error_sigla_duplicate">Já existe um código com esta sigla.</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_save">Salvar</string>
+    <string name="cd_edit_code">Editar código</string>
+    <string name="cd_delete_code">Excluir código</string>
+    <string name="cd_close">Fechar</string>
+
+    <!-- SBs e Reordenacao -->
+    <string name="tab_codes">Códigos</string>
+    <string name="tab_sbs">SB\'s</string>
+    <string name="reorder_hint">Segure um item para escolher a posição na lista</string>
+    <string name="dialog_reorder_title">Posição de %1$s</string>
+    <string name="dialog_reorder_subtitle">Escolha em qual posição este item deve aparecer ao adicionar:</string>
+    <string name="position_label">%1$dª posição</string>
+    <string name="position_current_badge">Atual</string>
+    <string name="action_new_sb">Nova SB</string>
+    <string name="dialog_new_sb_title">Adicionar SB</string>
+    <string name="dialog_edit_sb_title">Editar SB</string>
+    <string name="field_sb_code">SB (ex: PPF-3)</string>
+    <string name="field_sb_desc">Descrição (opcional)</string>
+    <string name="error_sb_empty">Informe o nome/código da SB.</string>
+    <string name="error_sb_duplicate">Já existe uma SB cadastrada com este nome.</string>
+    <string name="picker_sb_title">Selecionar SB</string>
+    <string name="picker_sb_none">Sem SB (-)</string>
+    <string name="picker_sb_manage_link">Gerenciar lista de SB\'s</string>
+    <string name="cd_edit_sb">Editar SB</string>
+    <string name="cd_delete_sb">Excluir SB</string>
+
+    <!-- Frontal -->
+    <string name="frontal_header_banner">FRONTAL — DIA %1$s</string>
+    <string name="frontal_row_vm">VM</string>
+    <string name="frontal_row_socaria">Socaria</string>
+    <string name="frontal_obs_label">OBS:</string>
+    <string name="frontal_block_tag">#%1$d</string>
+    <string name="frontal_block_socaria_item">Bloco #%1$d — Socaria</string>
+    <string name="error_frontal_empty">Preencha KM inicial e KM final em VM ou Socaria.</string>
+    <string name="frontal_summary_header">SOMATÓRIA DOS TOTAIS — SOCARIA (KM)</string>
+    <string name="frontal_summary_empty">Adicione blocos acima para somar o total de Socaria.</string>
+    <string name="frontal_total_label">TOTAL SOCARIA (KM)</string>
+    <string name="snackbar_frontal_deleted">Bloco Frontal removido</string>
+</resources>

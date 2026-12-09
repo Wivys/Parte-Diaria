@@ -1,0 +1,6 @@
+{
+  "name": "Boletim de Campo",
+  "description": "Aplicativo offline de apontamento diario de codigos operacionais, calculo automatico de tempos e controle de producao por SB e KM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
